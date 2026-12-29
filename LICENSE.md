@@ -1,9 +1,13 @@
-The Anticapitalist Software License (v1.4)
+# Licensing Overview — error-wtf/SSZ-Spectroscopy-Bridge
 
-Copyright (c) 2026 Lino Casu
+Copyright © 2026 Lino Casu and Carmen Casu
 
-This software is licensed under the Anticapitalist Software License:
-you may use, study, modify and redistribute this software freely for
-non-capitalist purposes. Sale of this software, its inclusion in
-paid products, or its use to enable rent extraction is not permitted.
-Full text: https://anticapitalist.software/
+This repository's own original code, manuscripts, documentation, tests, and research artifacts are licensed under the **Anti-Capitalist Software License (v 1.4)** (`LicenseRef-ACSL-1.4`).
+
+See [`LICENSE`](LICENSE) for the complete, unmodified official license text (source: https://anticapitalist.software/).
+
+See [`NOTICE.md`](NOTICE.md) and [`COPYRIGHT`](COPYRIGHT) for authorship, AI-assistance transparency, and third-party notices.
+
+## Prior Notice
+
+Replaced prior abbreviated/paraphrased Anticapitalist License ('Copyright (c) 2026 Lino Casu') with official verbatim ACSL v1.4 text; replaced AI entry 'Bingsi' in pyproject.toml authors with human authors Lino Casu and Carmen Casu.
